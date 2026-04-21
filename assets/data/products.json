@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1,
+    "name": "Small Convertible Flex Bag",
+    "category": "bags",
+    "subCategory": "Totes",
+    "price": 320.0,
+    "currency": "CAD",
+    "colors": ["#111111"],
+    "sizes": ["One Size"],
+    "isSoldOut": true,
+    "isSale": true,
+    "oldPrice": 385.0,
+    "images": [
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1776732588/ChatGPT_Image_21_avr._2026_%C3%A0_02_49_26_odk4xm.png",
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1776732428/ChatGPT_Image_21_avr._2026_%C3%A0_02_46_30_gfvccc.png"
+    ],
+    "description": "A versatile and stylish flex bag for any occasion."
+  },
+  {
+    "id": 2,
+    "name": "Studio Bag",
+    "category": "bags",
+    "subCategory": "Totes",
+    "price": 465.0,
+    "currency": "CAD",
+    "colors": ["#111111"],
+    "sizes": ["One Size"],
+    "isSoldOut": true,
+    "isSale": false,
+    "images": [
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1776732795/ChatGPT_Image_21_avr._2026_%C3%A0_02_44_23_fu3hkd.png",
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1776733103/ChatGPT_Image_21_avr._2026_%C3%A0_02_58_01_jobtsl.png"
+    ],
+    "description": "Minimalist studio bag for the modern creative."
+  },
+  {
+    "id": 3,
+    "name": "Louise Slide Sandal",
+    "category": "shoes",
+    "subCategory": "Heels",
+    "price": 395.0,
+    "currency": "CAD",
+    "colors": ["#111111"],
+    "sizes": ["37", "38", "39"],
+    "isSoldOut": false,
+    "isSale": true,
+    "oldPrice": 430.0,
+
+    "images": [
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1776733220/ChatGPT_Image_21_avr._2026_%C3%A0_02_59_50_rmmnpg.png",
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1776733395/ChatGPT_Image_21_avr._2026_%C3%A0_03_01_15_d29pds.png"
+    ],
+    "description": "Elegant slide sandals for everyday comfort."
+  },
+  {
+    "id": 4,
+    "name": "Mini Naomi Bag",
+    "category": "bags",
+    "subCategory": "Crossbody",
+    "price": 299.0,
+    "currency": "CAD",
+    "colors": ["#111111"],
+    "sizes": ["One Size"],
+    "isSoldOut": false,
+    "isSale": true,
+    "oldPrice": 315.0,
+    "images": [
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1776732970/ChatGPT_Image_21_avr._2026_%C3%A0_02_55_41_ukenzy.png",
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1776733380/ChatGPT_Image_21_avr._2026_%C3%A0_03_02_24_l10kga.png"
+    ],
+    "description": "Chic mini bag for your essentials."
+  },
+  {
+    "id": 5,
+    "name": "Helix",
+    "category": "bags",
+    "subCategory": "Totes",
+    "price": 470.0,
+    "currency": "CAD",
+    "colors": ["#111111"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/accessories-bag.jpg",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/leather-bag-gray.jpg"
+    ],
+    "description": "Modern helix design bag."
+  },
+  {
+    "id": 6,
+    "name": "Bo Ivy",
+    "category": "bags",
+    "subCategory": "Totes",
+    "price": 390.0,
+    "currency": "CAD",
+    "colors": ["#111111"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/leather-bag-gray.jpg",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/accessories-bag.jpg"
+    ],
+    "description": "Minimalist Bo Ivy bag."
+  },
+  {
+    "id": 7,
+    "name": "Pleated Heel Mule",
+    "category": "shoes",
+    "subCategory": "Heels",
+    "price": 495.0,
+    "currency": "CAD",
+    "colors": ["#111111"],
+    "sizes": ["37", "38", "39"],
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/shoes.jpg",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/leather-bag-gray.jpg"
+    ],
+    "description": "Sophisticated pleated heel mules."
+  },
+  {
+    "id": 8,
+    "name": "Brick",
+    "category": "bags",
+    "subCategory": "Totes",
+    "price": 385.0,
+    "currency": "CAD",
+    "colors": ["#111111"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/accessories-bag.jpg",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/leather-bag-gray.jpg"
+    ],
+    "description": "Structured brick bag."
+  },
+  {
+    "id": 9,
+    "name": "Multi-View Test Bag",
+    "category": "bags",
+    "subCategory": "Totes",
+    "price": 550.0,
+    "currency": "CAD",
+    "colors": ["#8B4513", "#000000", "#E4D00A"],
+    "sizes": ["Small", "Medium", "Large"],
+    "isSoldOut": false,
+    "isSale": false,
+    "images": [
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1741381700/vxnohke3j7pfijebpzxh.png",
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1741381554/ofq1plqvapxepmpy012w.png",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/analog-watch.jpg",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/people/kitchen-bar.jpg",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/people/smiling-man.jpg",
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1741381700/vxnohke3j7pfijebpzxh.png",
+      "https://res.cloudinary.com/dxtlsrtoq/image/upload/v1741381554/ofq1plqvapxepmpy012w.png",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/ecommerce/analog-watch.jpg",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/people/kitchen-bar.jpg",
+      "https://res.cloudinary.com/demo/image/upload/v1/samples/people/smiling-man.jpg"
+    ],
+    "description": "This is a special test product featuring multiple secondary images to verify the new gallery grid layout and sticky information behavior. It showcases how different image types (product, lifestyle, detail) render within the editorial-style grid."
+  }
+]
